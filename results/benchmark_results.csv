@@ -1,0 +1,10 @@
+algorithm,scenario,data_size,duration_ms,steps,search_index
+Jump Search,Best,100000,0.002600,1,0
+Exponential Search,Best,100000,0.000700,1,0
+Fibonacci Search,Best,100000,0.002600,12,1
+Jump Search,Average,100000,0.007000,192,49961
+Exponential Search,Average,100000,0.002300,25,50048
+Fibonacci Search,Average,100000,0.001300,10,50033
+Jump Search,Worst,100000,0.011100,460,99999
+Exponential Search,Worst,100000,0.001600,34,99999
+Fibonacci Search,Worst,100000,0.000500,4,99999
