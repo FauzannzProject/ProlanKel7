@@ -1,10 +1,31 @@
-algorithm,scenario,data_size,duration_ms,steps,search_index
-Jump Search,Best,100000,0.002600,1,0
-Exponential Search,Best,100000,0.000700,1,0
-Fibonacci Search,Best,100000,0.002600,12,1
-Jump Search,Average,100000,0.007000,192,49961
-Exponential Search,Average,100000,0.002300,25,50048
-Fibonacci Search,Average,100000,0.001300,10,50033
-Jump Search,Worst,100000,0.011100,460,99999
-Exponential Search,Worst,100000,0.001600,34,99999
-Fibonacci Search,Worst,100000,0.000500,4,99999
+category,algorithm,scenario,data_size,duration_ms,steps,peak_memory_kb,search_index
+Sorting,Merge Sort,Ascending,10000,1.391800,387343,13476.00,-1
+Sorting,Quick Sort,Ascending,10000,0.944600,174093,13476.00,-1
+Sorting,Heap Sort,Ascending,10000,3.367000,359225,13476.00,-1
+Sorting,Merge Sort,Descending,10000,1.325100,387010,13476.00,-1
+Sorting,Quick Sort,Descending,10000,1.146900,169026,13476.00,-1
+Sorting,Heap Sort,Descending,10000,3.999400,359311,13476.00,-1
+Sorting,Merge Sort,Ascending,50000,19.956500,2285829,14168.00,-1
+Sorting,Quick Sort,Ascending,50000,9.752000,900559,14168.00,-1
+Sorting,Heap Sort,Ascending,50000,22.961000,2145115,14168.00,-1
+Sorting,Merge Sort,Descending,50000,37.663800,2283932,14168.00,-1
+Sorting,Quick Sort,Descending,50000,19.714600,941620,14168.00,-1
+Sorting,Heap Sort,Descending,50000,41.331700,2146314,14168.00,-1
+Sorting,Merge Sort,Ascending,100000,67.329600,4871344,15736.00,-1
+Sorting,Quick Sort,Ascending,100000,26.661500,1829743,15736.00,-1
+Sorting,Heap Sort,Ascending,100000,49.336300,4590321,15736.00,-1
+Sorting,Merge Sort,Descending,100000,72.614000,4867592,15736.00,-1
+Sorting,Quick Sort,Descending,100000,16.339700,1888701,15736.00,-1
+Sorting,Heap Sort,Descending,100000,30.043500,4591744,15736.00,-1
+Searching,Jump Search,Best (First),100000,0.000200,2,15736.00,0
+Searching,Exponential Search,Best (First),100000,0.000300,1,15736.00,0
+Searching,Fibonacci Search,Best (First),100000,0.000600,12,15736.00,1
+Searching,Jump Search,Average (Middle),100000,0.003000,193,15736.00,49961
+Searching,Exponential Search,Average (Middle),100000,0.000700,26,15736.00,50048
+Searching,Fibonacci Search,Average (Middle),100000,0.000400,10,15736.00,50033
+Searching,Jump Search,Worst (Last),100000,0.002700,461,15736.00,99999
+Searching,Exponential Search,Worst (Last),100000,0.000300,34,15736.00,99999
+Searching,Fibonacci Search,Worst (Last),100000,0.000300,4,15736.00,99999
+Searching,Jump Search,Worst (Not Found),100000,0.001000,317,15736.00,-1
+Searching,Exponential Search,Worst (Not Found),100000,0.000300,34,15736.00,-1
+Searching,Fibonacci Search,Worst (Not Found),100000,0.000200,24,15736.00,-1
